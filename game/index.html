@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SUNHAVEN VALLEY</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #2a1c12;
+        overflow: hidden;
+      }
+      body {
+        display: grid;
+        place-items: center;
+        font-family: "Segoe UI", "Trebuchet MS", system-ui, sans-serif;
+      }
+      canvas {
+        width: min(100vw, 177.78vh);
+        height: min(56.25vw, 100vh);
+        display: block;
+        image-rendering: auto;
+        box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="1280" height="720"></canvas>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
